@@ -1,6 +1,6 @@
 {
   "name": "nahida",
-  "productName": "nahida-ai",
+  "productName": "Nahida",
   "version": "1.0.0",
   "description": "nahida-ai",
   "main": ".vite/build/index.js",

@@ -45,9 +45,9 @@ function onWindowClose() {
     :theme="theme" :theme-overrides="themeOverrides">
     <n-message-provider>
       <title-bar :is-maximizable="false" @close="onWindowClose">
-        <drag-region class="p-2 text-[16px]">{{ t('settings.title') }}</drag-region>
+        <drag-region class="p-2 pt-8 text-[16px]">{{ t('settings.title') }}</drag-region>
       </title-bar>
-      <n-scrollbar class="p-4 h-full">
+      <n-scrollbar class="p-4 pt-10 h-full">
         <n-tabs class="h-full" size="large" animated default-value="basic" v-model:value="activeTab">
           <n-tab-pane name="basic" :tab="t('settings.base')">
             <n-form ref="formRef" :model="formModel">

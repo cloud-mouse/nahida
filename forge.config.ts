@@ -5,14 +5,16 @@ const { FuseV1Options, FuseVersion } = require('@electron/fuses');
 module.exports = {
   packagerConfig: {
     name: 'Nahida',
-    icon: './public/nahida_icon.png',
+    icon: './public/assets/icons/nahida_icon',
     asar: true,
   },
   rebuildConfig: {},
   makers: [
     {
       name: '@electron-forge/maker-squirrel',
-      config: {},
+      config: {
+        setupIcon: './public/assets/icons/nahida_icon.ico' // Windows 安装包图标
+      },
     },
     {
       name: '@electron-forge/maker-zip',
@@ -20,7 +22,9 @@ module.exports = {
     },
     {
       name: '@electron-forge/maker-deb',
-      config: {},
+      config: {
+        setupIcon: './public/assets/icons/nahida_icon.png' // Linux 安装包图标
+      },
     },
     {
       name: '@electron-forge/maker-rpm',

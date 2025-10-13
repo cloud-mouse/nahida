@@ -88,5 +88,8 @@ typings/
 # Vite
 .vite/
 
+.ai.doc/
+.qwen/
+
 # Electron-Forge
 out/

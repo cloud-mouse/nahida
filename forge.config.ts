@@ -1,8 +1,11 @@
 const { FusesPlugin } = require('@electron-forge/plugin-fuses');
 const { FuseV1Options, FuseVersion } = require('@electron/fuses');
 
+
 module.exports = {
   packagerConfig: {
+    name: 'Nahida',
+    icon: './public/nahida_icon.png',
     asar: true,
   },
   rebuildConfig: {},
@@ -33,12 +36,12 @@ module.exports = {
         build: [
           {
             // `entry` is just an alias for `build.lib.entry` in the corresponding file of `config`.
-            entry: 'src/main.ts',
+            entry: 'main/index.ts',
             config: 'vite.main.config.ts',
             target: 'main',
           },
           {
-            entry: 'src/preload.ts',
+            entry: 'preload.ts',
             config: 'vite.preload.config.ts',
             target: 'preload',
           },
